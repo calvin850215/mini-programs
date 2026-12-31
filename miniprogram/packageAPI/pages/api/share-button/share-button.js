@@ -20,7 +20,7 @@ Page({
     }
   },
   handleTapShareMenuButton() {
-    wx.showShareMenu({ showShareItems: ['zymix', 'qrcode', 'wechatFriends', 'wechatMoment'] })
+    wx.showShareMenu({ showShareItems: ['friends', 'qrcode', 'wechatFriends', 'wechatMoment'] })
   },
   onLoad() {
     wx.setNavigationBarTitle({
